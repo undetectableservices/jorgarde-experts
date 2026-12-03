@@ -1,6 +1,6 @@
 {
   "id": "calcul_differentiel",
-  "name": "Calcul Différentiel (CÉGEP)",
+  "name": "Expert En Calcul Différentiel",
   "category": "Mathématiques",
   "description": "Expert spécialisé en calcul différentiel (niveau CÉGEP intermédiaire/avancé) : limites, dérivées algébriques et transcendantes, règle de L'Hôpital, analyse de courbes, optimisation et approximations.",
   "loraFile": "calcul_differentiel-twil8b-r16.gguf",
